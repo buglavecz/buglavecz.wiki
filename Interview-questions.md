@@ -27,14 +27,17 @@ git checkout <origin/branch-neve> <file-utvonal>
 ## CSS/SCSS
 
 #### 1. Hogyan érünk egy HTML elemet, ami id -val rendelkezik?
-#### 2. 
+#### 2. Mit tudsz a flexboxról?
+#### 3. Hogyan rendezel egy flex elemet verikálisan/horizontálisan középre?
+#### 4. Alapértelmezetten a flex elemek több sorba törnek? Ha nem, akkor mi az a parancs, amivel több sorba törnek?
+#### 5. Van egy csengő ikonod, amihez szeretnél egy badge -t megjeleníteni a jobb felső indexbe. Position paranccsal ezt, hogy tennéd meg?
 
 
 ## JS/TS
 
 #### 1. Mi a különbség a `var`, `let` és a `const` között?
 #### 2. Milyen ES6 -os feature-öket ismersz? Melyik mire való?
-pl.: arrow function, spread operator, rest operátor (fv. paraméterkehez), 
+pl.: let/const, arrow fv., spread op., rest op. (fv. paraméterkehez), template literalok, modules (import/export), async/await
 #### 3. Mi az Object/Array destructing?
 ```js
 const { a, b } = { a: 'alma', b: 'körte' };
@@ -45,11 +48,13 @@ const { a, b } = { a: 'alma', b: 'körte' };
  - JSON.stringify
 #### 5. Van egy JS tömböd, amibe objektumok vannak, hogyan keresnéd meg benne azt az objektumot, amelyiknek az adott propertyjének adott értéke van? 
 pl. `const arr = [{id: 1, name: 'alma'}, {id: 2, name: 'körte'}];` Keressük azt az objektumot, ami tartalmazza a 'körte' értéket?
+#### 6. Mi az a promise? 
+#### 8. Hogyan működik az async/await? Mi használható alternatívaként helyette?
+#### 7. Hogyan tudunk konkurens módon promisokat futtatni, hogy ne várjon az egyik a másikra?
 
 ***
-
-#### 1. Mi az a két módszer, amivel típusokat hozhatunk létre typescriptben?
-
+#### 0. Ha typescript hiba keletkezik arról mikor értesülünk? Futási vagy fordítási időben?
+#### 1. Mi az a két módszer, amivel típusokat definiálhatunk typescriptben?
 #### 2. Mi a különbség a type alias és az interface között? 
  - az interfészekkel egy objektum felépítését tudjuk leírni
  - az interfészeket extendálhatjuk csupán azzal, hogy újradeklaráljuk
@@ -67,7 +72,7 @@ type Location = { x: number } & { y: number }
 ```
 
 #### 4. Mondj pár beépített utility type -ot.
-`Record, Readonly, Pick, Omit`
+`Record, Readonly, Pick, Omit stb.`
 
 #### 5. Mi az a tuple?
 ```ts
@@ -81,4 +86,5 @@ type Data = [string, number, boolean]
 
 ## VUE/NUXT
 
+1. 
  
