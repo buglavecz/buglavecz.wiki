@@ -5,6 +5,7 @@
 #### 3. Milyen HTML lista típusokat ismersz? 
 #### 4. Ha egy oldalon navigációt szeretnél készíteni, akkor ahhoz milyen HTML elemeket használnál?
 #### 5. Mi az SVG HTML-ben? Mit tudsz az SVG spriteról? Hogyan tudunk egy SVG elemet a spriteból megjeleníteni?
+#### 6. ...
 
 ## GIT
 
@@ -86,5 +87,28 @@ type Data = [string, number, boolean]
 
 ## VUE/NUXT
 
-1. 
+#### 1. Mik azok a lifecycle hookok és sorolj fel párat, amit leggyakrabban használunk.
+#### 2. Sorold fel a feltétel dírektívát, amit templatekben használhaunk?
+#### 3. Mi a különbség a `v-if` és a `v-show` között?
+#### 4. Ha összeakarsz fogni pl. 3 div elemet egy feltételes megjelenítéshez, akkor erre milyen vuejs -es tag használható?
+#### 5. Mik azok a propok és mire valók?
+#### 6. Egy gyerek komponens hogyan tud kommunikálni a szűlő komponensel? 
+#### 7. Mik azok a slotok? Mi az a scopedSlot?
+#### 8. Mik azok a filterek és hogyan használhatjuk őket?
+#### 9. Mik azok mixinek, és vue3 -ban mivel cserélték le?
+#### 10. Mi az a store és milyen store kezelő könyvtárakat ismersz?
+#### 11. MI az a nextTick() beépített függvény?
+#### 12. Mi az a computed property és mi jellemzi?
+#### 12. Mire való a v-model direktíva? 
+#### 13. Mik azok a watcherek?
+#### 14. Module CSS nek mi az előnye?
+#### 15. Mi a legjobb módja, hogy egy komponenst újrarendereljünk anélkül, hogy újra töltjük az oldalt?
+#### 16. Mi az a server side rendering (SSR)?
+
+## ÁLtalános kérdések
+#### 1. Milyen module bundler eszközöket ismersz?
+#### 2. Mi az Eslint/styleint?
+#### 3. Ismered-e a cypress -t?
+#### 4. Milyen konténerizációs technológiát ismersz?
+#### 5. 
  
