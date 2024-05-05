@@ -36,6 +36,7 @@
 
 #### 1. 
 
+
 ## JS/TS
 
 #### 1. Mi a különbség a `var`, `let` és a `const` között?
@@ -44,16 +45,21 @@
 pl.: arrow function, spread operator, rest operátor (fv. paraméterkehez), 
 
 #### 3. Mi az Object/Array destructing?
+```js
+const { a, b } = { a: 'alma', b: 'körte' };
+```
 
 #### 4. Hogyan állapítanád meg, hogy egy JS objektum üres-e? 
  - Object.keys
  - for..in
  - JSON.stringify
 
-#### 5. Van egy JS tömböd, amibe objektek vannak (mindegyik azonos propertyvel rendelkezik), hogyan keresnéd meg benne azt a tömb elemet, amelyiknek az adott propertyjének adott értéke van? 
-pl. const arr = [{id: 1, name: 'alma'}, {id: 2, name: 'körte'}]; Keressük azt az objektet, ami tartalmazza a 'körte' értéket, és nekünk csak az id = 2 értékünk van meg.
+#### 5. Van egy JS tömböd, amibe objektumok vannak, hogyan keresnéd meg benne azt az objektumot, amelyiknek az adott propertyjének adott értéke van? 
+pl. `const arr = [{id: 1, name: 'alma'}, {id: 2, name: 'körte'}];` Keressük azt az objektumot, ami tartalmazza a 'körte' értéket?
 
+***
 
+#### 6. 
 
 ## VUE/NUXT
 
